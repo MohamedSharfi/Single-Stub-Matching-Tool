@@ -26,11 +26,11 @@ The tool finds the two lengths, d and l, in four steps. The equations are the st
 
 **1. Turn the reflection coefficient into an impedance.**
 
-$$Z = R + jX = Z_0\,\frac{1+\Gamma}{1-\Gamma}$$
+$$Z = R + jX = Z_0 \frac{1+\Gamma}{1-\Gamma}$$
 
 **2. Solve a quadratic for the line.** It has two roots, t₁ and t₂.
 
-$$Z_0(R-Z_0)\,t^2 - 2XZ_0\,t + (RZ_0 - R^2 - X^2) = 0$$
+$$Z_0(R-Z_0) t^2 - 2XZ_0 t + (RZ_0 - R^2 - X^2) = 0$$
 
 **3. Find the susceptance the stub has to cancel.**
 
@@ -38,7 +38,7 @@ $$B(t) = \frac{R^2t - (Z_0 - Xt)(X + Z_0t)}{Z_0\left[R^2 + (X+Z_0t)^2\right]}$$
 
 **4. Convert both to lengths in wavelengths.** If a result is negative, add 0.5.
 
-$$d = -\frac{1}{2\pi}\,\arctan(t_1) \qquad l = \frac{1}{2\pi}\,\arctan\left(-B(t_2)\,Z_0\right)$$
+$$d = -\frac{1}{2\pi} \arctan(t_1) \qquad l = \frac{1}{2\pi} \arctan\left(-B(t_2) Z_0\right)$$
 
 Swapping the two roots gives a second network that also works. [docs/theory.md](docs/theory.md) explains why the line and the stub use different roots, and covers the special case R = Z₀.
 
