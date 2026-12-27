@@ -42,7 +42,7 @@ $$d = -\frac{1}{2\pi} \arctan(t_1) \qquad l = \frac{1}{2\pi} \arctan\left(-B(t_2
 
 Swapping the two roots gives a second network that also works. [docs/theory.md](docs/theory.md) explains why the line and the stub use different roots, and covers the special case R = Z₀.
 
-## Results: Proof
+## Results
 
 ### Design requirement
 
@@ -89,15 +89,14 @@ Solid lines are the tool and dashed lines are the Smith chart. S21 (purple) is t
 
 A Keysight ADS simulation of the tool's designs gave 14.06 dB at 7 GHz and 14.40 dB at 10 GHz, so both meet the requirement.
 
-## Limits
+## Discussion
 
 - Lines are ideal. Loss, dispersion, junction effects and bias networks are not included, so a real layout still needs an EM or circuit simulator.
 - The ATF-35076 is only unconditionally stable from 16 GHz up in this data. At 7 and 10 GHz the reflection coefficients were chosen by hand from stability and gain circles. The tool does not draw those circles.
 - Only the input is well matched in the two example designs. The output return loss is only 1.6 dB at 7 GHz and 2.6 dB at 10 GHz.
 - The coursework also had a 4 GHz design. It is left out because its recorded lengths don't match its reflection coefficients, and its output is potentially unstable.
-- Nothing here has been built or measured.
 
-## Setup
+## Using the Tool
 
 The tool needs Python 3.8 or newer. The graphs also need `numpy` and `matplotlib`.
 
